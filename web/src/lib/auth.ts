@@ -1,3 +1,3 @@
-import { auth } from '@/app/api/auth/[...nextauth]/route'
+import { auth } from '@/auth'
 
 export const getSession = () => auth()

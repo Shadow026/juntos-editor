@@ -5,12 +5,14 @@ import type { NextRequest } from 'next/server'
 export async function middleware(req: NextRequest) {
   const session = await auth()
   const isLoggedIn = !!session?.user
+  const pathname = req.nextUrl.pathname
 
   // Rutas públicas que no requieren auth
-  const publicRoutes = ['/', '/auth/signin', '/api/auth', '/api/health']
-  const isPublicRoute = publicRoutes.some((route) =>
-    req.nextUrl.pathname.startsWith(route)
-  )
+  const publicRoutes = ['/', '/auth/signin', '/api/auth', '/api/health', '/share']
+  // ws-token con enlace público: el propio endpoint valida el token de share
+  const isShareWsToken = /^\/api\/documents\/\d+\/ws-token$/.test(pathname)
+  const isPublicRoute =
+    publicRoutes.some((route) => pathname.startsWith(route)) || isShareWsToken
 
   // Si no está logueado y intenta acceder a una ruta protegida, redirigir al login
   if (!isLoggedIn && !isPublicRoute) {
@@ -18,7 +20,7 @@ export async function middleware(req: NextRequest) {
   }
 
   // Si está logueado y está en el login, redirigir al dashboard
-  if (isLoggedIn && req.nextUrl.pathname === '/auth/signin') {
+  if (isLoggedIn && pathname === '/auth/signin') {
     return NextResponse.redirect(new URL('/dashboard', req.url))
   }
 
