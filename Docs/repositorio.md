@@ -15,12 +15,12 @@ Topics sugeridos:
 
 `nextjs`, `typescript`, `tiptap`, `yjs`, `hocuspocus`, `crdt`, `collaborative-editor`, `realtime`, `drizzle-orm`, `postgres`, `redis`, `docker`
 
-## Antes del primer push
+## Antes de publicar
 
-- [x] Historial purgado: el `GITHUB_SECRET` que aparecía en la primera versión de `.env.example` se eliminó de todos los commits con `git filter-branch` + `git gc --prune=now`. Verificado que no queda ninguna aparición en el historial.
-- [ ] **Rotar la OAuth App de GitHub** si ese `client secret` llegó a compartirse o si quieres empezar limpio: GitHub → Settings → Developer settings → OAuth Apps → tu app → *Generate a new client secret*. Actualiza `GITHUB_SECRET` en `.env` (no se versiona).
-- [ ] Confirmar que `.env`, `web/.env` y `web/.env copy` siguen ignorados (`git check-ignore -v .env web/.env`).
-- [ ] Revisar `git status` y que no haya archivos temporales ni `node_modules`.
+- [x] Historial verificado: sin secretos, credenciales ni datos personales. Los commits usan el email noreply de GitHub (`89603609+Shadow026@users.noreply.github.com`).
+- [x] `.env`, `web/.env` y `web/.env copy` están ignorados por git y excluidos de las imágenes Docker (`.dockerignore` con `.env*`).
+- [x] Licencia MIT incluida en `LICENSE` y referenciada en el README.
+- [ ] **Rotar la OAuth App de GitHub** si alguna vez se compartió algún secreto: GitHub → Settings → Developer settings → OAuth Apps → tu app → *Generate a new client secret*. Actualiza `GITHUB_SECRET` en `.env` (no se versiona).
 
 ## Crear el repositorio y subir
 
@@ -70,8 +70,9 @@ En GitHub → Settings → Developer settings → OAuth Apps, la app usada por A
 - En producción: `NEXTAUTH_SECRET` (y por tanto `COLLAB_JWT_SECRET`), `GITHUB_ID`, `GITHUB_SECRET`, `DATABASE_URL`, `REDIS_URL`, `NEXT_PUBLIC_COLLAB_URL` (en un VPS con TLS debe ser `wss://<dominio-collab>`).
 - Si se añade CI/CD, guardar los secretos en GitHub Actions Secrets o Environment Secrets, nunca en el YAML.
 
-### Licencia
-El repo aún no tiene `LICENSE`. Si es público, añade una (MIT es la más habitual para proyectos personales; para un producto comercial quizá quieras mantenerlo privado o usar una licencia más restrictiva).
+## Licencia
+
+El proyecto se distribuye bajo licencia **MIT** (ver [`LICENSE`](../LICENSE)), ya incluida en el repositorio.
 
 ## Archivos de repo ya incluidos
 

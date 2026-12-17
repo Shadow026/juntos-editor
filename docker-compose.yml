@@ -1,3 +1,5 @@
+# Credenciales y valores por defecto SOLO para desarrollo local.
+# En producción usa variables de entorno/secretos y TLS (ver Docs/operacion.md).
 services:
   postgres:
     image: postgres:16-alpine

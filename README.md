@@ -149,3 +149,7 @@ cd collab && npm install && npm start
 ```
 
 Para más detalle (migraciones, seed, troubleshooting) consulta [`Docs/operacion.md`](Docs/operacion.md).
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Shadow026.
