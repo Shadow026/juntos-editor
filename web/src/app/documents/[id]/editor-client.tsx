@@ -9,6 +9,7 @@ import CollaborationCursor from '@tiptap/extension-collaboration-cursor'
 import { HocuspocusProvider } from '@hocuspocus/provider'
 import * as Y from 'yjs'
 import { IndexeddbPersistence } from 'y-indexeddb'
+import { formatDate, formatDateTime } from '@/lib/format'
 
 type CollabRole = 'editor' | 'commenter' | 'viewer'
 
@@ -674,9 +675,9 @@ function SharePanel({ documentId }: { documentId: number }) {
             >
               <span style={{ color: '#334155' }}>
                 Enlace #{link.id} · {link.role === 'commenter' ? 'comentarios' : 'solo lectura'} ·{' '}
-                {new Date(link.created_at).toLocaleString('es-ES')}
+                {formatDateTime(link.created_at)}
                 {link.expires_at
-                  ? ` · caduca ${new Date(link.expires_at).toLocaleDateString('es-ES')}`
+                  ? ` · caduca ${formatDate(link.expires_at)}`
                   : ''}
               </span>
               <button

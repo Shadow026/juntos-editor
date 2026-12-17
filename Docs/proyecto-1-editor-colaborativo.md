@@ -432,12 +432,12 @@ usage_counters(workspace_id, metric, period_start, value)
 - [ ] Persistencia de snapshots
 - [ ] Resolver de entitlements + `/api/me`
 
-**Etapa 2**
-- [ ] Servidor Hocuspocus con auth
-- [ ] Awareness (cursores/avatares)
-- [ ] Permisos por documento y enlaces públicos
-- [ ] Presencia en Redis + límite de concurrentes
-- [ ] Test de convergencia
+**Etapa 2** *(completada)*
+- [x] Servidor Hocuspocus con auth
+- [x] Awareness (cursores/avatares)
+- [x] Permisos por documento y enlaces públicos
+- [x] Presencia en Redis + límite de concurrentes
+- [x] Test de convergencia
 
 **Etapa 3**
 - [ ] Job de snapshots
