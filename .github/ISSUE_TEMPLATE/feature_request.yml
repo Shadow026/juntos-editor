@@ -1,0 +1,39 @@
+name: Feature request
+description: Proponer una nueva funcionalidad o mejora
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o necesidad
+      description: ¿Qué problema resuelve esta propuesta?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Describe la solución que te gustaría
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Etapa relacionada
+      options:
+        - Etapa 3 — Historial y versiones
+        - Etapa 4 — Planes, límites y cobro
+        - Etapa 5 — Revisión, export y auditoría
+        - Etapa 6 — Hardening y lanzamiento
+        - Otra / no lo sé
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Alcance
+      options:
+        - label: Esta propuesta respeta los no-goals del MVP (ver README)
