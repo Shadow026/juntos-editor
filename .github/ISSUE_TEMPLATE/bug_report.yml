@@ -1,0 +1,53 @@
+name: Bug report
+description: Reportar un comportamiento incorrecto
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. Si es un problema de seguridad, no lo publiques aquí: sigue `SECURITY.md`.
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción
+      description: ¿Qué ocurre y qué esperabas que ocurriera?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      placeholder: |
+        1. Ir a ...
+        2. Hacer clic en ...
+        3. Ver el error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamiento esperado
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Entorno
+      description: Navegador, SO, versión de Node/Docker
+      placeholder: "Chrome 131, Windows 11, Docker Desktop 4.x"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o capturas
+      description: Salida de `docker logs editor-web` / `editor-collab` o errores de consola
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: He revisado `Docs/incidencias.md` y no está ya documentado
+          required: true
+        - label: No he incluido secretos ni datos personales en los logs
+          required: true

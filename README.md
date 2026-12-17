@@ -29,6 +29,7 @@ Plan original del proyecto: [`Docs/proyecto-1-editor-colaborativo.md`](Docs/proy
 | [`Docs/modelo-de-datos.md`](Docs/modelo-de-datos.md) | Tablas, relaciones, migraciones y datos semilla |
 | [`Docs/operacion.md`](Docs/operacion.md) | Puesta en marcha, variables de entorno, comandos, tests y troubleshooting |
 | [`Docs/incidencias.md`](Docs/incidencias.md) | Registro de bugs y problemas conocidos (INC-001: hydration mismatch en `/dashboard`) |
+| [`Docs/repositorio.md`](Docs/repositorio.md) | Nombre propuesto, creación del repo en GitHub, branch protection, seguridad y CI |
 | [`Docs/proyecto-1-editor-colaborativo.md`](Docs/proyecto-1-editor-colaborativo.md) | Plan original y roadmap de etapas |
 
 ## Estructura
