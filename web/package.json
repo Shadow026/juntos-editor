@@ -1,0 +1,39 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "seed": "tsx seed.ts"
+  },
+  "dependencies": {
+    "@tiptap/extension-collaboration": "^2.11.0",
+    "@tiptap/extension-collaboration-cursor": "^2.11.0",
+    "@tiptap/react": "^2.11.0",
+    "@tiptap/starter-kit": "^2.11.0",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
+    "next": "^15.0.0",
+    "next-auth": "^5.0.0-beta.32",
+    "postgres": "^3.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "y-indexeddb": "^9.0.12",
+    "y-protocols": "^1.0.6",
+    "y-prosemirror": "^1.2.13",
+    "yjs": "^13.6.20",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@auth/core": "^0.41.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4.23.16",
+    "typescript": "^5.4.0"
+  }
+}

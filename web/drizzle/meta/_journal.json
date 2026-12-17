@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797271954596,
+      "tag": "0000_watery_mephisto",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797275835224,
+      "tag": "0001_modern_vapor",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797276863451,
+      "tag": "0002_watery_star_brand",
+      "breakpoints": true
+    }
+  ]
+}
